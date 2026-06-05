@@ -1,0 +1,27 @@
+{
+  "name": "project-manager-spa",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SPA for internal project management with authentication and role-based access",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "json-server --watch db.json --port 3000"
+  },
+  "keywords": [
+    "spa",
+    "vite",
+    "vanilla-js",
+    "project-management"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Manager",
+      "email": "manager@test.com",
+      "password": "123456",
+      "role": "manager"
+    },
+    {
+      "id": 2,
+      "name": "Collaborator",
+      "email": "user@test.com",
+      "password": "123456",
+      "role": "collaborator"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Website Redesign",
+      "description": "Corporate website redesign project",
+      "status": "In Progress",
+      "createdDate": "2026-01-15",
+      "createdBy": 1,
+      "assignedTo": 1,
+      "schedules": [
+        "08:00",
+        "12:00",
+        "15:30",
+        "17:00"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Mobile App Development",
+      "description": "New mobile application for iOS and Android",
+      "status": "In Progress",
+      "createdDate": "2026-02-10",
+      "createdBy": 2,
+      "assignedTo": 2,
+      "schedules": [
+        "10:00",
+        "15:00"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "API Integration",
+      "description": "Integration of third-party payment gateway",
+      "status": "Completed",
+      "createdDate": "2026-01-20",
+      "createdBy": 1,
+      "assignedTo": 1,
+      "schedules": [
+        "09:00",
+        "13:00"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Database Migration",
+      "description": "Migration from old database to new cloud infrastructure",
+      "status": "Pending",
+      "createdDate": "2026-03-01",
+      "createdBy": 2,
+      "assignedTo": 2,
+      "schedules": [
+        "11:00",
+        "16:00"
+      ]
+    },
+    {
+      "name": "Mi Nuevo Proyecto",
+      "description": "Este es un proyecto de prueba creado por el colaborador",
+      "status": "Pending",
+      "assignedTo": 2,
+      "schedules": [
+        "09:00"
+      ],
+      "createdDate": "2026-06-05",
+      "createdBy": 2,
+      "id": 5
+    }
+  ]
+}
